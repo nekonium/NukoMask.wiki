@@ -79,5 +79,5 @@ https://github.com/nekonium/NukoMask/blob/master/app/scripts/metamask-controller
 1. [リリースページ](https://github.com/nekonium/NukoMask/releases)``から、NukoMaskのブラウザにあわせたzipファイルをダウンロードしてください。chromeの場合は、*****-chrome.[version].zipです。
 2. zipファイルを展開して下さい。
 3. chromeのメニューから、その他ツール→拡張機能を選択するか、アドレスバーに"chrome://extensions/"を入力して拡張機能の設定を開きます。
-4. パッケージ化されていない拡張機能を取り込むを選択して、zipファイルを展開したディレクトリを指定します。
+4. 右上のデベロッパーモードをONにします。パッケージ化されていない拡張機能を取り込むを選択して、zipファイルを展開したディレクトリを指定します。
 5. NukoMaskがChrome拡張に取り込まれ、アドレスバーの横に黒Nukoja![](https://github.com/nekonium/NukoMask/raw/master/app/images/icon-16.png)が現れます。
