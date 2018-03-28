@@ -70,6 +70,7 @@ if(window.NukoMask){
 インジェクションスクリプトのソースコードは、以下のURLを参照してください。
 
 https://github.com/nekonium/NukoMask/blob/master/app/scripts/inpage.js
+
 https://github.com/nekonium/NukoMask/blob/master/app/scripts/metamask-controller.js
 
 
